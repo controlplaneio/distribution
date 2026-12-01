@@ -12,5 +12,5 @@ images:
     newTag: 0.8.1
     digest: sha256:00b0a225d12fedf5e8d2ec08cac5463ee02627c6194e370447f0399cca36435a
   - name: cpar.dev/spiffe/distroless-fips/spiffe-csi-driver
-    newTag: 0.3.0
-    digest: sha256:d9ea6b7c3b5e6646322db85360c507a13e8aa986924e4271d6d3b642d55312b3
+    newTag: 0.4.0
+    digest: sha256:e970fbd501855395705aaa1537ae2934a74e135146fe25a1adf622d9081c1bbf

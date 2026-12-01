@@ -1,0 +1,9 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: spire
+spec:
+  url: oci://cpar.dev/spire/charts/spire
+  ref:
+    tag: 0.31.1
+    digest: sha256:292f4df81fd75fb3470e746e94927c32fd49d2ff60e5d340f0dad9c05f2a435a
