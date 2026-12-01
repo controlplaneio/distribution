@@ -4,7 +4,7 @@ images:
     digest: sha256:8f84d8bb4f4acf5ef2e89635be7a22f4dbf8dc27220bb840d19a008fbb93134c
   - name: cpar.dev/spire/distroless-fips/spire-agent
     newTag: 1.15.5
-    digest: sha256:0415f030a028d3b4a177fc5f4e34c29ad623130f2486917bd10d23be04f507dc
+    digest: sha256:096c3a8f48af0b8246d5380fba5b1fa857449ad6151712658656b90e267ab9bf
   - name: cpar.dev/spire/distroless-fips/oidc-discovery-provider
     newTag: 1.15.5
     digest: sha256:e03794a4d55073f5f3990d5cbfd7a529892df7e498a391dcac5809d7737fe8b5
