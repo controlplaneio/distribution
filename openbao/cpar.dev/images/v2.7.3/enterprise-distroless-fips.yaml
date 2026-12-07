@@ -1,16 +1,16 @@
 images:
   - name: cpar.dev/openbao/distroless-fips/openbao
     newTag: v2.7.3
-    digest: sha256:6ca8dadd6cfeaa396befa9661050091a64945310854d88072848a8c453a83c83
+    digest: sha256:4a301a7467922d3e30e857a51ff1e5264c2ec5272a402e45e520b7e7f1d64bf4
   - name: cpar.dev/openbao/distroless-fips/openbao-k8s
     newTag: v1.4.0
-    digest: sha256:c5b8705c02050a2da8390ff595b491bd09cbbfd06445355498484dba00d38456
+    digest: sha256:1b73a11f9f7618ae7032f2c56cd9812916e69b555ad9c9f597273177e86c94d6
   - name: cpar.dev/openbao/distroless-fips/openbao-csi-provider
     newTag: v2.0.3
-    digest: sha256:6355af7b61063a7b6c3a38b2ce6f5ee058ea602b5e6f19cb126f4fafa14d0d92
+    digest: sha256:8f9434bb731a17e2ea998b49f6b7258af4d5f335011f92f020f29bf0458695b0
   - name: cpar.dev/openbao/distroless-fips/openbao-snapshot-agent
     newTag: v0.4.5
-    digest: sha256:307238dae4bfe43fa97a821d922c1ab6cf821644f2613027be30a5c0369dfc4f
+    digest: sha256:32647ae67038caeddfb77b07e887015003f5e58341c34380f98f68dae3c3aaf6
   - name: cpar.dev/openbao/distroless-fips/openbao-plugin-kms-pkcs11
     newTag: kms-pkcs11-v0.3.0
-    digest: sha256:649b003a0f1896f48e3206e797556edc8d58dc8379069ce42175458f6724c3c0
+    digest: sha256:0e42e08b20424afe438a28fb91cbed0c36cf5542f071fad6a04feeb01dd43f70
