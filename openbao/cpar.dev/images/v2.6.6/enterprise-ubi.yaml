@@ -1,13 +1,13 @@
 images:
   - name: cpar.dev/openbao/ubi/openbao
     newTag: v2.6.6
-    digest: sha256:978d1e863fbde6c286032a28c04934e6ed1b97dbc53e87494a0bc296ad0e6762
+    digest: sha256:3c563cbd5c36c623fbcc60e82f6c1c637db36853b59a2079660a92bf0e4ad9a9
   - name: cpar.dev/openbao/ubi/openbao-k8s
     newTag: v1.4.0
-    digest: sha256:a2b38923463c5b991968d2d1fa1fefa24b0492c03a5caebdbb4b56c60fa8f128
+    digest: sha256:ab5835950d14b3ff38bb54e5eddcb6af1612bf57907dc43557bbd4ef13c0fbb6
   - name: cpar.dev/openbao/ubi/openbao-csi-provider
     newTag: v2.0.3
-    digest: sha256:7688b84400e015dde0f8f78899d218cec4bbf0e99483a8e0455f0273266e9005
+    digest: sha256:f8f06dd693883186caeed6fd371b11eca1fe26a2385282da78f930accaf17a73
   - name: cpar.dev/openbao/ubi/openbao-snapshot-agent
     newTag: v0.4.5
-    digest: sha256:ef4c762141b3a6e4da363408e2d602d76e9ff8a3c9840267f4156323cd7f3342
+    digest: sha256:3927334dafb81f1a6a4517fc4cd64da6cd10d1fd02b9af42bd6b54750b6aed04

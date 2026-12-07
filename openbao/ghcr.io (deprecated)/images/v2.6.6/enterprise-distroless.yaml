@@ -1,4 +1,4 @@
 images:
   - name: ghcr.io/controlplaneio/distroless/openbao
     newTag: v2.6.6
-    digest: sha256:ba174f06e56ea3965ea44cae5e459d7f3cdbcd17ebb12925f6de90b32e7100ec
+    digest: sha256:1c2e11bd0639207bc4c993d8f9efce828d8e0077cc4d0b153feb8a2b69738a87
