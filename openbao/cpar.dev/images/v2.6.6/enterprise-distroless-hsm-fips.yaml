@@ -1,4 +1,4 @@
 images:
   - name: cpar.dev/openbao/distroless-hsm-fips/openbao
     newTag: v2.6.6
-    digest: sha256:f567fefa6e98747ea79efd7c8152325d94bff1061c7c6bfd7de5ce541a8a625c
+    digest: sha256:435b45c1c923d58d23aa154c1d07f859ad13b8899773d60a655665810a019feb
