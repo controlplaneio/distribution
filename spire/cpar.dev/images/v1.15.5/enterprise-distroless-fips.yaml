@@ -1,16 +1,16 @@
 images:
   - name: cpar.dev/spire/distroless-fips/spire-server
     newTag: 1.15.5
-    digest: sha256:8f84d8bb4f4acf5ef2e89635be7a22f4dbf8dc27220bb840d19a008fbb93134c
+    digest: sha256:be8317bd94f1ae88980065e01bc2501061c8d16514149260bcb5539720891d18
   - name: cpar.dev/spire/distroless-fips/spire-agent
     newTag: 1.15.5
-    digest: sha256:096c3a8f48af0b8246d5380fba5b1fa857449ad6151712658656b90e267ab9bf
+    digest: sha256:36f9ff21c188ca0827f954d4c4fe6d58708f721452bd3109b569303d4d2fa95c
   - name: cpar.dev/spire/distroless-fips/oidc-discovery-provider
     newTag: 1.15.5
-    digest: sha256:e03794a4d55073f5f3990d5cbfd7a529892df7e498a391dcac5809d7737fe8b5
+    digest: sha256:b1b7d0fdae7cf9b016d179864ed9d7d184800423a5361150e735eb7f13ba6bfe
   - name: cpar.dev/spire/distroless-fips/spire-controller-manager
     newTag: 0.8.0
-    digest: sha256:340059a73b23473b6ab421faaf3538f144d7bd822f3c069171f10cee553af3f1
+    digest: sha256:99fb268e43561155d258ffbdecd105c0d993774af72ab3a47417952c16e809a5
   - name: cpar.dev/spiffe/distroless-fips/spiffe-csi-driver
     newTag: 0.3.0
-    digest: sha256:d9ea6b7c3b5e6646322db85360c507a13e8aa986924e4271d6d3b642d55312b3
+    digest: sha256:18f66c237c9fdde0d90a0276c4832db7eefe9d56a487183ee8a4e172678c48c5
