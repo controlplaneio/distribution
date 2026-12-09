@@ -1,13 +1,13 @@
 images:
   - name: cpar.dev/openbao/distroless-fips/openbao
     newTag: v2.6.6
-    digest: sha256:8423a81ac7d21896a507b0c29b8657c5526c1b2204af6dea5d6ea46719f41f03
+    digest: sha256:dd8f6ac0d83925dcbedf5590a37a616089390e2a61c8f1b74357550bab89e151
   - name: cpar.dev/openbao/distroless-fips/openbao-k8s
     newTag: v1.4.0
-    digest: sha256:1b73a11f9f7618ae7032f2c56cd9812916e69b555ad9c9f597273177e86c94d6
+    digest: sha256:d5057373e173d639900bd61b56c1da61df7b8ed27c0c2e2c41be9387a7410d30
   - name: cpar.dev/openbao/distroless-fips/openbao-csi-provider
     newTag: v2.0.3
-    digest: sha256:8f9434bb731a17e2ea998b49f6b7258af4d5f335011f92f020f29bf0458695b0
+    digest: sha256:1db30af6df84f9968e7f74921906a1a35e18fc73d82e107ba2a82c2813df4356
   - name: cpar.dev/openbao/distroless-fips/openbao-snapshot-agent
     newTag: v0.4.5
-    digest: sha256:32647ae67038caeddfb77b07e887015003f5e58341c34380f98f68dae3c3aaf6
+    digest: sha256:67d20f712b1353ae45a6a8192622f71e74f6767afe7e87906f7efb022daeb287
