@@ -1,4 +1,4 @@
 images:
   - name: ghcr.io/controlplaneio/ubi-fips/openbao
     newTag: v2.7.3
-    digest: sha256:e74d6f508bbe79f499fef2ba153c9978c33513d134c687c430c7c89ffd6b266b
+    digest: sha256:c9c7aa4808cd08df1a7bbfc388ef04eeb108eed16ad9fc1a6b1d7173a042cb2b
