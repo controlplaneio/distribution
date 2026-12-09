@@ -1,4 +1,4 @@
 images:
   - name: cpar.dev/dex/distroless-fips/dex
     newTag: v2.45.1
-    digest: sha256:a9018ed48bb43c5d31a96c777f72266714e5dff16a1cc396a66fc47d1f4b1883
+    digest: sha256:53a289dcdd80413458467b0eb57914a50f73b768d6e95564dba53f82d9db5c41
