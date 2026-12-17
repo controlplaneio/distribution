@@ -85,7 +85,7 @@ jobs:
           set -euo pipefail
           case "$TARGET" in
             fluxcd) images_dir="fluxcd/ghcr.io (deprecated)/images" ;;
-            openbao) images_dir="openbao/ghcr.io (deprecated)/images" ;;
+            openbao) images_dir="openbao/cpar.dev/images" ;;
             dex) images_dir="dex/ghcr.io (deprecated)/images" ;;
             spire) images_dir="spire/cpar.dev/images" ;;
             flux-mcp-enterprise) images_dir="fluxcd/ghcr.io (deprecated)/addons/flux-mcp-enterprise/images" ;;
@@ -170,7 +170,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Login to GitHub Container Registry
-        if: inputs.target != 'spire'
+        if: inputs.target != 'spire' && inputs.target != 'openbao'
         uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           registry: ghcr.io

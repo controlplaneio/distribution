@@ -1,4 +1,0 @@
-images:
-  - name: ghcr.io/controlplaneio/distroless-fips/openbao
-    newTag: v2.6.6
-    digest: sha256:dd8f6ac0d83925dcbedf5590a37a616089390e2a61c8f1b74357550bab89e151
