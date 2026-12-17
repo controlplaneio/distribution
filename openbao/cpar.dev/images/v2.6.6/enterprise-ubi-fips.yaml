@@ -1,7 +1,7 @@
 images:
   - name: cpar.dev/openbao/ubi-fips/openbao
     newTag: v2.6.6
-    digest: sha256:b916e30ce60810050d0c6e6776f8f5f355ab128fe6b4e185e62832f696f2e7c0
+    digest: sha256:09198a4fede2ff203d61f1c4dab13e021d17952efd5f20f414d30caacab41c37
   - name: cpar.dev/openbao/ubi-fips/openbao-k8s
     newTag: v1.4.0
     digest: sha256:520372a1cfb348023e7db304cd81c18cbd8caf4e1f830b2aaecad7891db98b06
@@ -10,4 +10,4 @@ images:
     digest: sha256:67d6776aabb60904b9597f9d4b079e5c2b3dfd7d6f6d517d724f991003fc4c14
   - name: cpar.dev/openbao/ubi-fips/openbao-snapshot-agent
     newTag: v0.4.5
-    digest: sha256:9807aad0dee44e8154fc7b069f406aa0b9e4afc19ff766a4f7cfc20ab527d25c
+    digest: sha256:ff0bd9cad85f4d463ef734052bb5fdc68b94f7f87ca2b2164df04fd621bda712
