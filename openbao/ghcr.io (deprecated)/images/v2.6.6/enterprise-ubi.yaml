@@ -1,4 +1,0 @@
-images:
-  - name: ghcr.io/controlplaneio/ubi/openbao
-    newTag: v2.6.6
-    digest: sha256:b78a9473536168cf622fe4b9cd3c8e69e764fad0346212f7df22fda55578b5e1

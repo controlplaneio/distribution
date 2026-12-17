@@ -194,24 +194,19 @@ case "$TARGET" in
     ;;
 
   openbao)
-    GHCR_IMAGES_DIR="${ROOT_DIR}/openbao/ghcr.io (deprecated)/images"
     CPAR_IMAGES_DIR="${ROOT_DIR}/openbao/cpar.dev/images"
-    GHCR_BASE="ghcr.io/controlplaneio"
     CPAR_BASE="cpar.dev/openbao"
     VARIANTS=(ubi ubi-fips distroless distroless-fips)
     # Variants published only to CPAR. The HSM variant exists for the server
-    # image only; it has no deprecated GHCR mirror and no auxiliary images.
+    # image only and has no auxiliary images.
     CPAR_ONLY_VARIANTS=(distroless-hsm-fips)
 
     variants_to_update=("${VARIANTS[@]}")
-    if [ -d "${GHCR_IMAGES_DIR}/${VERSION}" ]; then
+    if [ -d "${CPAR_IMAGES_DIR}/${VERSION}" ]; then
       existing=()
-      for file in "${GHCR_IMAGES_DIR}/${VERSION}"/enterprise-*.yaml; do
-        [ -f "$file" ] || continue
-        v="$(basename "$file")"
-        v="${v#enterprise-}"
-        v="${v%.yaml}"
-        existing+=("$v")
+      for variant in "${VARIANTS[@]}"; do
+        [ -f "${CPAR_IMAGES_DIR}/${VERSION}/enterprise-${variant}.yaml" ] || continue
+        existing+=("$variant")
       done
       [ "${#existing[@]}" -gt 0 ] && variants_to_update=("${existing[@]}")
     fi
@@ -226,11 +221,8 @@ case "$TARGET" in
     fi
 
     for variant in "${variants_to_update[@]}"; do
-      ghcr_refs=("${GHCR_BASE}/${variant}/openbao:${VERSION}")
       cpar_refs=("${CPAR_BASE}/${variant}/openbao:${VERSION}")
       if [ "$INCLUDE_OPENBAO_COMPONENTS" = "true" ]; then
-        # These component images are published to CPAR; the deprecated GHCR
-        # pin namespace only contains the main OpenBao image.
         cpar_refs+=(
           "${CPAR_BASE}/${variant}/openbao-k8s:${OPENBAO_K8S_VERSION}"
           "${CPAR_BASE}/${variant}/openbao-csi-provider:${OPENBAO_CSI_PROVIDER_VERSION}"
@@ -240,8 +232,6 @@ case "$TARGET" in
           cpar_refs+=("${CPAR_BASE}/${variant}/openbao-plugin-kms-pkcs11:${OPENBAO_PLUGIN_KMS_PKCS11_VERSION}")
         fi
       fi
-      write_pin_file "${GHCR_IMAGES_DIR}/${VERSION}/enterprise-${variant}.yaml" \
-        < <(printf '%s\n' "${ghcr_refs[@]}")
       write_pin_file "${CPAR_IMAGES_DIR}/${VERSION}/enterprise-${variant}.yaml" \
         < <(printf '%s\n' "${cpar_refs[@]}")
     done

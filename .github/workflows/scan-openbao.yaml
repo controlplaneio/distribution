@@ -32,7 +32,7 @@ jobs:
     with:
       pins: >-
         openbao/cpar.dev/images/%VERSION%/enterprise-ubi.yaml
-      version-dir: openbao/ghcr.io (deprecated)/images
+      version-dir: openbao/cpar.dev/images
       version: ${{ inputs.version }}
       minor-count: '3'
       ignore-prefix: openbao
@@ -52,7 +52,7 @@ jobs:
     with:
       pins: >-
         openbao/cpar.dev/images/%VERSION%/enterprise-distroless.yaml
-      version-dir: openbao/ghcr.io (deprecated)/images
+      version-dir: openbao/cpar.dev/images
       version: ${{ inputs.version }}
       minor-count: '3'
       exclude-latest: true
@@ -73,7 +73,7 @@ jobs:
     with:
       pins: >-
         openbao/cpar.dev/images/%VERSION%/enterprise-distroless-hsm-fips.yaml
-      version-dir: openbao/ghcr.io (deprecated)/images
+      version-dir: openbao/cpar.dev/images
       version: ${{ inputs.version }}
       minor-count: '3'
       ignore-prefix: openbao
@@ -93,7 +93,7 @@ jobs:
     with:
       pins: >-
         openbao/cpar.dev/images/%VERSION%/enterprise-distroless-fips.yaml
-      version-dir: openbao/ghcr.io (deprecated)/images
+      version-dir: openbao/cpar.dev/images
       version: ${{ inputs.version }}
       minor-count: '3'
       image-filter: 'openbao-plugin-kms-pkcs11'
