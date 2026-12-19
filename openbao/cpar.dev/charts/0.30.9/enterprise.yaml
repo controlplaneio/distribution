@@ -1,0 +1,9 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: openbao
+spec:
+  url: oci://cpar.dev/openbao/charts/openbao
+  ref:
+    tag: 0.30.9
+    digest: sha256:ca4c08bd42b16e8ff61201856db8cb3c448c4fd110f22725672c7159cfaa8541
