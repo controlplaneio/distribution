@@ -4,10 +4,10 @@ images:
     digest: sha256:f7fa9b003413cf187e7d25b3d256632c101ff52bc37a37eba2896427c3667947
   - name: cpar.dev/openbao/distroless/openbao-k8s
     newTag: v1.4.0
-    digest: sha256:673bb5cbb636ef793523d10524e17fff349179b9bc7a32408360602e03c38ac8
+    digest: sha256:b28f6c7f246ee1574c2c21444205ad2c9cdcc83947012b5727dc1fced58fa4b9
   - name: cpar.dev/openbao/distroless/openbao-csi-provider
     newTag: v2.0.3
-    digest: sha256:83478e0e4b40bee9aa6cc1a71827c6d0c17a80b73e6d45906bb7248f9313a64d
+    digest: sha256:63fb3cfb5aa2c5dc8e904c5172343a980d5242f08a1f6bd5f4efe7b660933a2d
   - name: cpar.dev/openbao/distroless/openbao-snapshot-agent
     newTag: v0.4.5
     digest: sha256:188a68eb97ea4f8e92cd62b6eaeed680e0cd69533f0dbd86ef652474b48ac91c
